@@ -37,6 +37,7 @@
 2. **Frontend**: React
 3. **Database**: PostgreSQL
 4. **Testing**: Jest for unit testing. Postman for e2e testing.
+5. **Node Version**: v16 (Pinned for compatibility)
 
 # Features
 
@@ -152,3 +153,11 @@ Test will login as **username:** admin, **password:** admin123 and create users 
 ```bash
 yarn test:e2e
 ```
+
+## **Deploy with Docker**
+
+You can run the entire app using docker compose.
+
+**Note:** This deployment is configured to use **Node.js v16** as the base image for stability.
+
+On root directory
